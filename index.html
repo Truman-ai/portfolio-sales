@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박주찬 | B2B Sales Portfolio</title>
+<meta name="description" content="고객을 이해하고, 기술로 가치를 제안하는 사람. 전자상거래 사업기획·운영 6년 5개월, 기업·기관 협력, 고객 접점, AI 업무 혁신 경험을 바탕으로 B2B SaaS 세일즈로 전문성을 넓히고 있습니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="박주찬 | B2B Sales Portfolio">
+<meta property="og:description" content="고객을 이해하고, 기술로 가치를 제안하는 사람 — 사업기획 6년+ · B2B 커뮤니케이션 · IT · AI">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --ink:#0b1324; --text:#1f2937; --muted:#5b6474; --line:#e3e7ee; --bg:#fff; --surface:#f5f7fa;
+  --accent:#1f4fd8; --accent-ink:#163a9e; --accent-soft:#edf2ff; --accent-line:#c9d6ff;
+  --radius:14px; --maxw:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--text);background:var(--bg);font-size:17px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent);overflow-wrap:anywhere}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:12px;z-index:30;background:#fff;padding:8px 12px;border-radius:8px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(8px);-webkit-backdrop-filter:saturate(180%) blur(8px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:16px;height:60px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand small{font-weight:500;color:var(--muted);margin-left:8px;font-size:14px}
+.nav{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--muted);text-decoration:none;font-size:15px;padding:6px 10px;border-radius:8px;white-space:nowrap}
+.nav a:hover{color:var(--ink);background:var(--surface)}
+.btn{display:inline-flex;align-items:center;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:9px 16px;border-radius:10px;white-space:nowrap}
+.btn:hover{background:var(--accent-ink)}
+
+/* hero */
+.hero{padding:72px 0 44px}
+.eyebrow,.sec-label{font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--accent);margin:0}
+h1{font-size:clamp(2rem,5.2vw,3.3rem);line-height:1.25;letter-spacing:-.025em;color:var(--ink);margin:14px 0 16px;font-weight:800}
+.name{font-weight:600;color:var(--ink);margin:0 0 8px}
+.lead{font-size:clamp(1.02rem,1.6vw,1.13rem);color:var(--muted);max-width:740px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.chips li{font-size:14px;font-weight:600;color:var(--accent-ink);background:var(--accent-soft);padding:5px 12px;border-radius:999px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:40px 0 0;padding:0;list-style:none}
+.metric{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:#fff}
+.metric b{display:block;font-size:clamp(1.45rem,2.5vw,1.95rem);color:var(--ink);letter-spacing:-.02em;line-height:1.2}
+.metric span{display:block;font-weight:600;color:var(--text);margin-top:8px;font-size:15px;line-height:1.45}
+.metric em{display:block;font-style:normal;color:var(--muted);font-size:13px;margin-top:4px;line-height:1.45}
+.nw{white-space:nowrap}
+.overview{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:14px 0 0;padding:0;list-style:none}
+.overview a{display:block;height:100%;text-decoration:none;color:inherit;background:var(--surface);border-radius:var(--radius);padding:18px 18px 20px;border:1px solid transparent}
+.overview a:hover{border-color:var(--accent)}
+.overview .k{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--accent)}
+.overview strong{display:block;color:var(--ink);font-size:16px;margin:6px 0 4px;line-height:1.4}
+.overview p{margin:0;font-size:14px;color:var(--muted);line-height:1.5}
+
+/* sections */
+section.block{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.55rem,3.2vw,2.15rem);line-height:1.3;letter-spacing:-.02em;color:var(--ink);margin:10px 0 14px;font-weight:800}
+h3{font-size:1.25rem;color:var(--ink);margin:0 0 8px;line-height:1.4;letter-spacing:-.01em}
+h3.sub{font-size:1.1rem;margin:40px 0 0}
+h3.small{font-size:13px;letter-spacing:.1em;color:var(--muted);margin:0 0 12px;font-weight:700}
+.case{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;border:1px solid var(--line);border-radius:18px;padding:32px;margin-top:28px;background:#fff}
+.case.full{grid-template-columns:1fr}
+.case p{margin:0 0 10px}
+.case .meta{font-size:14px;color:var(--muted);margin:0 0 14px;line-height:1.6}
+.steps{list-style:none;padding:0;margin:12px 0 0}
+.steps li{position:relative;padding-left:18px;margin:6px 0}
+.steps li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.result{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 0;padding:0;list-style:none}
+.result li{background:var(--surface);border-radius:10px;padding:10px 14px;font-size:14px;line-height:1.45;color:var(--muted)}
+.result li b{display:block;font-size:19px;color:var(--ink)}
+.link-skill{margin:18px 0 0 !important;font-size:14px;color:var(--muted)}
+.link-skill b{color:var(--ink)}
+.note{font-size:14px;color:var(--muted);margin:10px 0 0}
+figure{margin:0}
+.gallery{display:grid;gap:16px;align-content:start}
+.gallery img{border-radius:12px;border:1px solid var(--line);background:var(--surface)}
+figcaption{font-size:13px;color:var(--muted);margin-top:6px;line-height:1.45}
+
+/* before / after flow */
+.flow{margin:16px 0 4px}
+.flow-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0}
+.flow-row .tag{font-size:13px;font-weight:700;min-width:108px;color:var(--muted)}
+.flow-row.after .tag{color:var(--accent)}
+.flow-row .s{font-size:14px;padding:7px 11px;border-radius:8px;background:var(--surface);border:1px solid var(--line)}
+.flow-row.after .s{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent-ink);font-weight:600}
+.flow-row .arr{color:var(--muted);font-size:13px}
+
+/* proposal process */
+.process{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0;margin:4px 0 18px}
+.process li{counter-increment:p;background:var(--surface);border-radius:10px;padding:12px;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.process li b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:2px}
+.process li b::before{content:counter(p) ". ";color:var(--accent)}
+
+/* objection handling */
+.objection{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:4px 0 0}
+.obj{display:grid;grid-template-columns:1fr 1.5fr}
+.obj + .obj{border-top:1px solid var(--line)}
+.obj > div{padding:16px 18px}
+.obj .q{background:#fff;font-weight:600;color:var(--ink)}
+.obj .a{background:var(--accent-soft)}
+.obj .lab{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--muted);margin-bottom:4px}
+.obj .a .lab{color:var(--accent)}
+.obj ul{margin:0;padding-left:18px}
+.quote{border-left:3px solid var(--accent);padding:2px 0 2px 16px;margin:22px 0 0 !important;color:var(--ink);font-weight:600}
+
+/* cards */
+.subgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.mini{border:1px solid var(--line);border-radius:14px;padding:22px;background:#fff}
+.mini h4{margin:0 0 6px;font-size:1.05rem;color:var(--ink)}
+.mini p{margin:0;font-size:15px}
+.mini img{margin-top:14px;border-radius:10px;border:1px solid var(--line)}
+.mini.ahead{margin-top:16px;background:var(--surface);border-color:transparent}
+.tools{display:grid;gap:10px;margin:14px 0 0;padding:0;list-style:none}
+.tools li{background:var(--surface);border-radius:12px;padding:12px 16px;font-size:14.5px;line-height:1.5}
+.tools li b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+
+/* grow */
+.grow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 0;padding:0;list-style:none}
+.grow li{border:1px solid var(--line);border-radius:14px;padding:22px}
+.grow .k{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+.grow strong{display:block;color:var(--ink);font-size:1.1rem;margin:6px 0}
+.grow p{margin:0;font-size:15px;color:var(--muted)}
+.closing{margin:32px 0 0;padding:26px 30px;border-radius:18px;background:var(--ink);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.closing p{margin:0;font-size:1.12rem;font-weight:600;color:#fff}
+.closing .btn{background:#fff;color:var(--ink)}
+.closing .btn:hover{background:var(--accent-soft)}
+
+/* profile */
+.profile{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:24px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline > li{padding:14px 0;border-top:1px solid var(--line)}
+.timeline > li:first-child{border-top:0;padding-top:0}
+.timeline .when{display:block;font-size:13px;color:var(--muted)}
+.timeline strong{color:var(--ink)}
+.timeline ul{margin:6px 0 0;padding-left:18px;font-size:15px}
+.awards{list-style:none;margin:0;padding:0}
+.awards li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5}
+.awards li:first-child{border-top:0;padding-top:0}
+.awards .y{color:var(--muted);font-variant-numeric:tabular-nums}
+.awards small{display:block;color:var(--muted);font-size:13px}
+.kv{list-style:none;margin:0;padding:0;font-size:15px}
+.kv li{padding:5px 0}
+.gap{margin-top:30px !important}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;font-size:13px;color:var(--muted)}
+footer p{margin:4px 0}
+
+/* responsive */
+@media (max-width:900px){
+  .metrics,.overview{grid-template-columns:repeat(2,1fr)}
+  .case{grid-template-columns:1fr;padding:24px;gap:22px}
+  .subgrid,.profile,.grow{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .hero{padding:44px 0 32px}
+  .brand small,.site-header .btn{display:none}
+  .metrics{gap:10px}
+  .metric{padding:16px}
+  .metric b{font-size:1.3rem}
+  .overview{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr 1fr}
+  .obj{grid-template-columns:1fr}
+  .case{padding:20px}
+  section.block{padding:52px 0}
+  .flow-row .tag{width:100%}
+}
+
+/* print (A4) */
+@media print{
+  @page{size:A4;margin:12mm}
+  html{scroll-behavior:auto}
+  body{font-size:10pt;line-height:1.5;color:#000}
+  .site-header,.overview,.skip{display:none !important}
+  .wrap{max-width:none;padding:0}
+  .hero{padding:0 0 8pt}
+  h1{font-size:24pt;margin:6pt 0 8pt}
+  h2{font-size:16pt;margin:4pt 0 6pt}
+  h3{font-size:12pt}
+  .lead{font-size:10.5pt}
+  section.block{padding:14pt 0 4pt}
+  .metrics{grid-template-columns:repeat(4,1fr);gap:8pt;margin-top:14pt}
+  .metric{padding:10pt}
+  .metric b{font-size:15pt}
+  .case{grid-template-columns:1.3fr .7fr;padding:12pt;gap:14pt;margin-top:10pt;border-color:#ccc}
+  .case.full{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr 1fr}
+  .subgrid,.profile{grid-template-columns:1fr 1fr;gap:12pt}
+  .grow{grid-template-columns:repeat(3,1fr);gap:8pt}
+  .mini,.metric,.grow li,figure,.obj,.awards li,.timeline > li,.flow,.process,.result,.closing{break-inside:avoid}
+  h2,h3,h4,.sec-label{break-after:avoid}
+  .gallery img{max-height:58mm;width:auto;max-width:100%}
+  .mini img{max-height:42mm;width:auto;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  a.ext::after{content:" (" attr(href) ")";font-size:8.5pt;color:#444}
+  .closing{background:none;border:1px solid #bbb;margin-top:14pt}
+  .closing p{color:#000}
+  .closing .btn{background:none;color:#000;padding:0}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">박주찬<small>B2B Sales Portfolio</small></a>
+    <nav class="nav" aria-label="섹션 이동">
+      <a href="#understand">파악</a>
+      <a href="#propose">제안</a>
+      <a href="#persuade">설득</a>
+      <a href="#innovate">혁신</a>
+      <a href="#grow">성장</a>
+      <a href="#profile">프로필</a>
+    </nav>
+    <a class="btn" href="mailto:offb106@gmail.com">이메일 보내기</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">B2B SALES PORTFOLIO</p>
+    <h1>고객을 이해하고,<br>기술로 가치를 제안하는 사람</h1>
+    <p class="name">박주찬 · Juchan Park</p>
+    <p class="lead">6년 넘게 전자상거래 사업을 기획·운영하며 외부 플랫폼·공공기관과 협력하고, 고객을 직접 만나 제안하고, AI로 일하는 방식을 바꿔 왔습니다. 이 경험을 바탕으로 B2B SaaS 세일즈로 전문성을 넓히고 있습니다.</p>
+    <ul class="chips" aria-label="핵심 키워드">
+      <li>사업기획 6년+</li>
+      <li>B2B 커뮤니케이션</li>
+      <li>IT 서비스 이해</li>
+      <li>생성형 AI 실무</li>
+    </ul>
+
+    <ul class="metrics" aria-label="핵심 성과">
+      <li class="metric"><b>6년 5개월</b><span>전자상거래 사업기획·운영</span><em>한국우편사업진흥원 · 2019.04–2025.08</em></li>
+      <li class="metric"><b>+780%</b><span>오픈마켓 연동 전후 월평균 거래액 증가</span><em>외부 플랫폼 API 연동 프로젝트</em></li>
+      <li class="metric"><b>7건 · <span class="nw">약 29억 원</span></b><span>공공사업 제안 과정 참여</span><em>참여한 사업들의 총 예산 규모</em></li>
+      <li class="metric"><b>최우수상 3회</b><span>사내 업무혁신·AI 활용 경진대회</span><em>2019 · 2020 · 2024</em></li>
+    </ul>
+
+    <ol class="overview" aria-label="사례 한눈에 보기">
+      <li><a href="#understand"><span class="k">01 파악</span><strong>고객과 기술의 언어를 연결</strong><p>오픈마켓 API 연동 · 공동인증서 등록 5→3단계</p></a></li>
+      <li><a href="#propose"><span class="k">02 제안</span><strong>상대방의 기준에서 설계</strong><p>발주기관의 평가 기준에 맞춘 공공사업 제안</p></a></li>
+      <li><a href="#persuade"><span class="k">03 설득</span><strong>망설이는 이유에 답하기</strong><p>소상공인 대상 지원사업 참여 제안·모집</p></a></li>
+      <li><a href="#innovate"><span class="k">04 혁신</span><strong>필요한 도구는 직접 제작</strong><p>방송 대본 생성 GPT 설계 · AI 활용 최우수상</p></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 01 UNDERSTAND -->
+<section class="block" id="understand">
+  <div class="wrap">
+    <p class="sec-label">01 · UNDERSTAND</p>
+    <h2>고객과 기술의 언어를 연결하다</h2>
+    <p class="lead">외부 플랫폼, 개발팀, 운영부서, 고객센터가 각자 다른 언어로 요구할 때, 그 사이에서 요구사항을 정리하고 실제로 돌아가는 운영 구조까지 만들었습니다.</p>
+
+    <article class="case">
+      <div>
+        <h3>오픈마켓 제휴 및 API 연동</h3>
+        <p class="meta">우체국쇼핑 · 협업사: 이베이, 11번가 등 · 역할: 제휴·운영 기준 협의, 요구사항 조율, CS 프로세스 정립</p>
+        <p>우체국쇼핑 상품을 외부 오픈마켓에서 판매할 수 있도록 플랫폼 연동을 추진했습니다. 플랫폼마다 데이터 구조와 흐름이 달라, 어떤 데이터를 어떤 형식으로 언제 주고받을지 구체화해 개발팀과 조율했습니다.</p>
+        <ul class="steps">
+          <li>플랫폼사와 연동 방식·운영 기준 협의</li>
+          <li>개발 일정·요구사항 조율, 테스트 시나리오 작성·수행</li>
+          <li>상품등록 → 주문 → 배송 → 클레임까지 운영 흐름 정립</li>
+          <li>오픈 후 몰린 고객문의를 유형별로 정리해 대응 매뉴얼과 이관 계획을 만들고, 5개월 만에 콜센터로 정식 이관</li>
+        </ul>
+        <ul class="result">
+          <li><b>+780%</b>연동 전후 월평균 거래액</li>
+          <li><b>최우수상</b>사내 업무혁신경진대회 (2019)</li>
+          <li><b>적극행정 사례</b>과학기술정보통신부 선정 (2020)</li>
+        </ul>
+        <p class="link-skill"><b>세일즈와 연결되는 지점</b> — 기업 간 요구 조율 · 고객 니즈의 구조화 · IT 제품 이해</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://truman-ai.github.io/portfolio-plan/images/ebay-composite.jpg" alt="이베이 베스트 1~4위 및 일일 최고매출상품 선정 화면" loading="lazy">
+          <figcaption>연동 후 이베이 베스트 1~4위 · 일일 최고매출상품 선정</figcaption>
+        </figure>
+        <figure>
+          <img src="https://truman-ai.github.io/portfolio-plan/images/api-award.jpg" alt="과학기술정보통신부 적극행정 사례 선정 자료" loading="lazy">
+          <figcaption>과학기술정보통신부 적극행정 사례 선정</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="case full">
+      <div>
+        <h3>공동인증서 등록 절차 5단계 → 3단계</h3>
+        <p class="meta">사내 운영시스템 개선 · 정산 업무 효율화</p>
+        <p>공급업체의 공동인증서를 등록할 때마다 개발팀에 요청해야 했던 방식을, 기획팀이 화면에서 직접 처리하도록 바꿨습니다. 현업이 반복해서 겪는 불편을 찾아 시스템으로 줄인 경험입니다.</p>
+        <div class="flow" role="img" aria-label="개선 전 5단계: 공급업체 입점, 업체정보 등록 요청, 개발팀 수동 등록, 기획팀 확인, 공급업체 인증서 등록. 개선 후 3단계: 공급업체 입점, 업체정보 직접 등록, 공급업체 인증서 등록.">
+          <div class="flow-row"><span class="tag">개선 전 · 5단계</span><span class="s">공급업체 입점</span><span class="arr">→</span><span class="s">업체정보 등록 요청</span><span class="arr">→</span><span class="s">개발팀 수동 등록</span><span class="arr">→</span><span class="s">기획팀 확인</span><span class="arr">→</span><span class="s">공급업체 인증서 등록</span></div>
+          <div class="flow-row after"><span class="tag">개선 후 · 3단계</span><span class="s">공급업체 입점</span><span class="arr">→</span><span class="s">업체정보 직접 등록</span><span class="arr">→</span><span class="s">공급업체 인증서 등록</span></div>
+        </div>
+        <ul class="result">
+          <li><b>5 → 3단계</b>처리 단계 축소</li>
+          <li><b>개발팀 개입 제거</b>기획팀이 직접 처리</li>
+        </ul>
+        <p class="link-skill"><b>세일즈와 연결되는 지점</b> — 고객 업무의 비효율을 찾고, 시스템이 덜어 주는 부담을 직접 겪어 본 경험</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 02 PROPOSE -->
+<section class="block" id="propose">
+  <div class="wrap">
+    <p class="sec-label">02 · PROPOSE</p>
+    <h2>상대방의 기준에서 가치를 설계하다</h2>
+    <p class="lead">좋은 문장보다 먼저, 발주기관이 무엇을 근거로 결정하는지를 파악했습니다. 정책과 공모사업에서 기회를 찾고, 기관의 평가 기준에 맞춰 사업을 설계했습니다.</p>
+
+    <article class="case">
+      <div>
+        <h3>정부·유관기관 공공사업 발굴 및 제안</h3>
+        <p class="meta">협업 기관: 정부부처 · 지자체 · 공공기관 · 역할: 사업 기회 발굴, 제안서 작성, 기관 실무 협의, 수주 사업 운영·성과관리</p>
+        <ol class="process">
+          <li><b>기회 발굴</b>정책·공모사업 모니터링</li>
+          <li><b>기준 분석</b>발주기관의 요구와 평가 기준</li>
+          <li><b>제안 설계</b>목표·추진계획·예산·성과지표·기대효과</li>
+          <li><b>협의·관리</b>실무 협의, 일정·예산·성과관리</li>
+        </ol>
+        <p>기관마다 중요하게 보는 기준이 달랐습니다. 소상공인 판로 확대가 목적인 기관은 매출보다 참여 소상공인 수와 지역 파급 효과를 봤고, 기부·나눔을 연계한 기관에는 공익적 효과를 수치로 제시해야 했습니다. 그래서 기관별로 사업 컨셉·실행 계획·성과지표를 다르게 설계했습니다.</p>
+        <ul class="result">
+          <li><b>7건 · 약 29억 원</b>공공사업 제안 과정 참여 (참여 사업 총 예산 규모)</li>
+        </ul>
+        <p class="note">사업별로 맡은 역할의 범위는 서로 달랐습니다.</p>
+        <p class="link-skill"><b>세일즈와 연결되는 지점</b> — 사업 기회 발굴 · 상대의 요구에 맞춘 제안 · 내부·외부 이해관계자 협의</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://truman-ai.github.io/portfolio-plan/images/public-projects.png" alt="우체국쇼핑 중소기업유통센터 소상공인 기획전 운영 화면" loading="lazy">
+          <figcaption>우체국쇼핑 × 중소기업유통센터 소상공인 기획전 운영 화면</figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 03 PERSUADE -->
+<section class="block" id="persuade">
+  <div class="wrap">
+    <p class="sec-label">03 · PERSUADE</p>
+    <h2>고객이 미처 생각하지 못한 가치</h2>
+    <p class="lead">판로가 절실하지만 비용과 효과가 불확실해 망설이는 소상공인에게 라이브커머스 지원사업 참여를 제안했습니다. 작은 사업자에게 도입을 제안하고, 망설이는 이유에 하나씩 답하는 일이었습니다.</p>
+
+    <article class="case">
+      <div>
+        <h3>소상공인 라이브커머스 참여업체 모집</h3>
+        <p class="meta">고객: 판로 개척이 필요한 소상공인 · 채널: 직접 방문, 전화, 이메일, 문자, 필요시 다른 담당자·협력사를 통한 연결 · 사업: 라이브커머스 지원사업 (2025년 6억 2,700만 원 규모 사업 수주 기여)</p>
+        <div class="objection">
+          <div class="obj">
+            <div class="q"><span class="lab">고객의 망설임</span>자부담금이 부담스럽다</div>
+            <div class="a"><span class="lab">제가 전달한 가치</span>전체 비용의 70% 이상을 국가에서 지원받을 수 있는 기회</div>
+          </div>
+          <div class="obj">
+            <div class="q"><span class="lab">고객의 망설임</span>방송이 매출로 이어질지 확신할 수 없다</div>
+            <div class="a"><span class="lab">제가 전달한 가치</span>
+              <ul>
+                <li>새로운 유통채널을 경험하며 쌓는 판매 감각</li>
+                <li>방송 후에도 홍보에 쓸 수 있는 영상과 사진</li>
+                <li>실제 매출 상승으로 이어진 우수기업 사례</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <p class="quote">매출 효과를 약속하지는 않았습니다. 한계를 숨기지 않으면서 그 안의 가치를 고객의 상황에 맞게 전달하는 것, 제가 추구하는 영업입니다.</p>
+        <p class="link-skill"><b>세일즈와 연결되는 지점</b> — 소규모 고객 대상 제안 · 도입 장벽 대응 · 다채널 후속 연락</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://truman-ai.github.io/portfolio-plan/images/shohost-composite.jpg" alt="라이브커머스 쇼호스트로 직접 방송을 진행하는 장면 모음" loading="lazy">
+          <figcaption>라이브커머스 쇼호스트로 직접 출연 · 2022 사내 쇼호스트 공모 우수상</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <div class="subgrid">
+      <div class="mini">
+        <h4>고객 앞에서 직접 판매하기</h4>
+        <p>쇼호스트로 직접 출연해 상품의 특징을 나열하기보다 고객이 왜 이 상품을 선택해야 하는지를 설명했고, 실시간 반응을 보며 강조점과 소구 방식을 바로 조정했습니다.</p>
+      </div>
+      <div class="mini">
+        <h4>영업의 출발점 · NH농협은행 (2017)</h4>
+        <p>창구에서 금융상품을 판매하며 부지점장에게 영업을 잘한다는 평가를 받았습니다. 고객에게 필요한 상품과 팔아야 하는 상품 사이에서, 좋은 영업이 무엇인지 처음 고민한 곳입니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 INNOVATE -->
+<section class="block" id="innovate">
+  <div class="wrap">
+    <p class="sec-label">04 · INNOVATE</p>
+    <h2>필요한 도구는 직접 만들어 쓴다</h2>
+    <p class="lead">기존 도구에 업무를 맞추기보다, 업무에 맞는 도구를 직접 만들어 씁니다.</p>
+
+    <article class="case">
+      <div>
+        <h3>생성형 AI × 라이브커머스 (2024)</h3>
+        <p class="meta">방송 대본·오프닝 영상·레시피 영상 제작에 생성형 AI를 적용하고, 대본 생성용 GPT를 직접 설계</p>
+        <ul class="tools">
+          <li><b>방송 대본</b>자체 설계 GPT “우쇼라이브 스크립터” — 상품과 컨셉을 입력하면 대본 생성</li>
+          <li><b>오프닝 영상</b>ChatGPT(작사) · Suno(작곡) · Stable Video(영상 생성)</li>
+          <li><b>레시피 영상</b>DALL·E(스토리보드) · Vrew(외국어 자막·더빙)</li>
+        </ul>
+        <ul class="result">
+          <li><b>최우수상</b>2024 사내 AI 활용 경진대회</li>
+        </ul>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://truman-ai.github.io/portfolio-plan/images/wosho-gpt.webp" alt="자체 설계한 우쇼라이브 스크립터 GPT 화면" loading="lazy">
+          <figcaption>직접 설계한 방송 대본 생성 GPT</figcaption>
+        </figure>
+        <figure>
+          <img src="https://truman-ai.github.io/portfolio-plan/images/ai-opening.webp" alt="생성형 AI로 만든 오프닝 영상의 한 장면" loading="lazy">
+          <figcaption>생성형 AI로 만든 오프닝 영상</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <h3 class="sub">업무 밖에서도 직접 만든 도구</h3>
+    <div class="subgrid">
+      <div class="mini">
+        <h4>컨퍼런스 참가접수 웹앱</h4>
+        <p>구두와 엑셀로 취합하던 참가신청을 웹·모바일 접수로 바꿨습니다. 참석일·숙박·식사·차량운행 정보를 한 번에 받아 구글 시트에 자동으로 입력되게 해, 운영진이 바로 확인할 수 있게 했습니다.</p>
+        <img src="https://truman-ai.github.io/portfolio-plan/images/conference-app.webp" alt="컨퍼런스 참가접수 앱의 신청자 정보, 식사 신청, 숙박 신청 화면" loading="lazy">
+      </div>
+      <div class="mini">
+        <h4>커뮤니티 웹앱</h4>
+        <p>찬송가 번호·제목 검색에서 시작해 일정·소식·통계 차트까지 기능을 하나씩 넓혀 온, 지금도 운영 중인 교회 커뮤니티 웹앱입니다.</p>
+        <img src="https://truman-ai.github.io/portfolio-plan/images/community-app.webp" alt="커뮤니티 앱의 홈, 찬송가 목록, 찬송가 상세 화면" loading="lazy">
+      </div>
+    </div>
+    <p class="note">요즘은 취미로 자기관리와 스마트폰 사용 습관 개선을 돕는 모바일 앱을 개발하고 있습니다.</p>
+
+    <div class="mini ahead">
+      <h4>영업에서는 이렇게 쓰고 싶습니다</h4>
+      <p>회사의 보안·개인정보 정책 범위 안에서, 고객의 업무 환경과 상담 이력을 체계적으로 쌓아 더 적합한 제안을 찾고, 영업 활동과 성과의 관계를 데이터로 살펴 개선 방향을 찾는 데 AI를 활용하고 싶습니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 05 GROW -->
+<section class="block" id="grow">
+  <div class="wrap">
+    <p class="sec-label">05 · GROW</p>
+    <h2>한 분야에서 깊이를 갖는다는 것</h2>
+    <p class="lead">한 분야에서 오래 일했다는 것과 그 분야에 깊이를 갖게 되었다는 것은 다르다고 생각합니다.</p>
+    <ol class="grow">
+      <li><span class="k">STEP 1</span><strong>기본기와 개인 성과</strong><p>제품과 고객을 충분히 익히고, 세일즈 기본기와 개인 성과부터 확보합니다.</p></li>
+      <li><span class="k">STEP 2</span><strong>나만의 판단 기준</strong><p>고객이 제품을 선택하거나 도입을 보류하는 이유, 시장의 특성, 성과가 나는 조건을 경험과 데이터로 이해합니다.</p></li>
+      <li><span class="k">STEP 3</span><strong>제품과 시장의 연결</strong><p>현장 인사이트를 제품 개선과 영업 전략으로 전달하고, AI·데이터로 조직의 영업 생산성을 높입니다.</p></li>
+    </ol>
+    <div class="closing">
+      <p>영업이 작동하는 원리를 이해하고 설명할 수 있는 사람으로 성장하겠습니다.</p>
+      <a class="btn" href="mailto:offb106@gmail.com">offb106@gmail.com</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROFILE -->
+<section class="block" id="profile">
+  <div class="wrap">
+    <p class="sec-label">PROFILE</p>
+    <h2>프로필</h2>
+    <div class="profile">
+      <div>
+        <h3 class="small">경력</h3>
+        <ul class="timeline">
+          <li>
+            <span class="when">2019.04 – 2025.08 · 6년 5개월</span>
+            <strong>한국우편사업진흥원</strong> · 전자상거래지원센터(우체국쇼핑) · 대리
+            <ul>
+              <li>외부 전자상거래 플랫폼 제휴 및 API 연동</li>
+              <li>공공사업 발굴·제안, 수주 사업 운영·성과관리</li>
+              <li>소상공인 라이브커머스 지원사업 기획·운영, 쇼호스트 출연</li>
+              <li>고객상담 업무 분석·매뉴얼 제작, 콜센터 이관</li>
+              <li>3개 대학 연계 전자상거래 현장실습 12개 기수 운영 (수료생 88명)</li>
+            </ul>
+          </li>
+          <li>
+            <span class="when">2017.04 – 2017.11 · 8개월</span>
+            <strong>NH농협은행</strong> · 행원
+            <ul>
+              <li>창구 업무, 고객 응대, 금융상품 영업</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3 class="small gap">학력 · 어학 · 자격</h3>
+        <ul class="kv">
+          <li>충남대학교 수학정보통계학부 수학과 학사 (2016 졸업)</li>
+          <li>IELTS Overall 7.0</li>
+          <li>영한 통역 100시간+ (미국·독일 기반 컨퍼런스 동시통역 포함)</li>
+          <li>AICE Basic (KT · 한국경제신문)</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="small">수상 · 선정</h3>
+        <ul class="awards">
+          <li><span class="y">2024</span><span>사내 AI 활용 경진대회 최우수상<small>생성형 AI × 라이브커머스</small></span></li>
+          <li><span class="y">2023</span><span>우정사업본부장 표창<small>우체국쇼핑 사업 활성화 기여</small></span></li>
+          <li><span class="y">2022</span><span>업무혁신경진대회 우수상<small>소상공인 온라인 유통판로 지원 확대</small></span></li>
+          <li><span class="y">2022</span><span>사내 쇼호스트 공모 우수상</span></li>
+          <li><span class="y">2020</span><span>과학기술정보통신부 적극행정 사례 선정<small>오픈마켓 API 연동</small></span></li>
+          <li><span class="y">2020</span><span>업무혁신경진대회 최우수상<small>대국민 공적 마스크 공급 추진</small></span></li>
+          <li><span class="y">2019</span><span>업무혁신경진대회 최우수상<small>오픈마켓 API 연동</small></span></li>
+        </ul>
+
+        <h3 class="small gap">연락처</h3>
+        <ul class="kv">
+          <li>이메일 · <a href="mailto:offb106@gmail.com">offb106@gmail.com</a></li>
+          <li>LinkedIn · <a class="ext" href="https://www.linkedin.com/in/juchanp/" target="_blank" rel="noopener">linkedin.com/in/juchanp</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>수치 기준 — 거래액 증가율: 오픈마켓 연동 전후 월평균 거래액 비교 · 공공사업 규모: 제안 과정에 참여한 7개 사업의 총 예산 · 라이브커머스: 수주에 기여한 지원사업 규모</p>
+    <p>© 2026 박주찬</p>
+  </div>
+</footer>
+</body>
+</html>
